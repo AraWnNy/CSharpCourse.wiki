@@ -1,1 +1,1 @@
-CSharpCourse
+Bu repo Engin Demiroğ'un C# kursundan yardım alınarak hazırlanmıştır. Kendim kursa çalıştığım sürece aldığım notları ve kendi yaptığım projeleri dahil ederekten bu repoyu hazırladım ve güncellemeye de devam edeceğim.
